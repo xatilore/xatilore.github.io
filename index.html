@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11100e">
+  <meta name="description" content="Track the next daily streak reset for Sword Fights on The Elevator.">
+  <title>SFOE — Daily Streak Reset</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Sword Fights on The Elevator home">
+        <span class="brand-mark">⚔</span>
+        <span class="brand-copy">
+          <strong>SWORD FIGHTS</strong>
+          <small>ON THE ELEVATOR</small>
+        </span>
+      </a>
+      <div class="topbar-right">
+        <span class="live-indicator"><i></i> LIVE COUNTDOWN</span>
+        <span class="edition">DAILY STREAK TRACKER</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow"><span></span> THE DAILY CYCLE <span></span></div>
+        <h1>THE NEXT <em>RESET</em></h1>
+        <p class="intro">The next day begins. A new streak awaits its claim.</p>
+
+        <div class="countdown-panel">
+          <div class="panel-topline">
+            <span class="panel-label"><span class="small-sword">✦</span> TIME UNTIL RESET</span>
+            <span class="utc-pill">00:00 UTC / GMT</span>
+          </div>
+          <div class="timer" role="timer" aria-label="Time remaining until the next daily reset">
+            <div class="time-unit"><span id="hours">00</span><small>HOURS</small></div>
+            <b class="separator">:</b>
+            <div class="time-unit"><span id="minutes">00</span><small>MINUTES</small></div>
+            <b class="separator">:</b>
+            <div class="time-unit"><span id="seconds">00</span><small>SECONDS</small></div>
+          </div>
+          <div class="progress-track"><div class="progress-fill" id="day-progress"></div></div>
+          <div class="progress-caption">
+            <span>DAILY CYCLE PROGRESS</span>
+            <span id="progress-value">0%</span>
+          </div>
+          <div class="panel-bottom">
+            <div class="next-reset">
+              <span class="info-icon">◷</span>
+              <div><small>NEXT RESET DATE</small><strong id="reset-date">Loading…</strong></div>
+            </div>
+            <div class="vertical-rule"></div>
+            <div class="next-reset">
+              <span class="info-icon">⌖</span>
+              <div><small>YOUR LOCAL RESET TIME</small><strong id="local-reset">Loading…</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="claim-note">
+          <span class="claim-icon">✧</span>
+          <p><strong>READY YOUR SWORD.</strong> Your next daily streak can be claimed once the countdown reaches zero.</p>
+        </div>
+      </section>
+
+      <section class="details-grid" aria-label="Reset details">
+        <article class="detail-card">
+          <div class="card-icon">☼</div>
+          <div class="card-content">
+            <span class="card-kicker">RESET SCHEDULE</span>
+            <h2>Every midnight</h2>
+            <p>The daily cycle rolls over at <strong>00:00 UTC</strong>, every single day.</p>
+          </div>
+        </article>
+        <article class="detail-card">
+          <div class="card-icon">♜</div>
+          <div class="card-content">
+            <span class="card-kicker">YOUR NEXT CHANCE</span>
+            <h2>Claim your streak</h2>
+            <p>Return after the reset to claim the next available daily streak.</p>
+          </div>
+        </article>
+        <article class="detail-card">
+          <div class="card-icon">⌛</div>
+          <div class="card-content">
+            <span class="card-kicker">TIME STANDARD</span>
+            <h2>GMT / UTC</h2>
+            <p>This timer follows UTC, so local daylight-saving changes won't shift it.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-rule"><span>✦</span></div>
+      <p>AN UNOFFICIAL COMMUNITY COUNTDOWN</p>
+      <small>SWORD FIGHTS ON THE ELEVATOR · DAILY STREAK TRACKER</small>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
